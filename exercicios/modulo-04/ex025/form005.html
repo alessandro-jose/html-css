@@ -3,26 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulário</title>
+    <title>Formulários</title>
 </head>
 <body>
-    <h1>Exemplo de Formulário</h1>
+    <h1>Testando formulários</h1>
     <form action="cadastro.php" method="get" autocomplete="on">
         <fieldset>
             <legend>Sexo</legend>
-            <input type="radio" name="sexo" id="isxmas" value="M"> <label for="isxmas">Masculino</label><br>
-            <input type="radio" name="sexo" id="isxfem" value="F" checked> <label for="isxfem">Feminino</label>
+            <p>
+        
+                <input type="radio" name="sexo" id="imas" value="m" checked>
+                <label for="imas">Masculino</label>
+            </p>
+            <p>
+        
+                <input type="radio" name="sexo" id="ifem" value="f">
+                <label for="ifem">Ferminino</label>
+            </p>
         </fieldset>
         <fieldset>
             <legend>Esportes favoritos</legend>
-            <input type="checkbox" name="esbas" id="iesbas" checked> <label for="iesbas">Basquete</label><br>
-            <input type="checkbox" name="esfut" id="iesfut" checked> <label for="iesfut">Futebol</label><br>
-            <input type="checkbox" name="esnat" id="iesnat"> <label for="iesnat">Natação</label><br>
-            <input type="checkbox" name="esten" id="iesten"> <label for="iesten">Tênis</label><br>
+            <p>
+                <input type="checkbox" name="fut" id="ifut">
+                <label for="ifut" >Football</label>
+            </p>
+            <p>
+                <input type="checkbox" name="bas" id="ibas" checked>
+                <label for="ibas">Basquete</label>
+            </p>
+            <p>
+                <input type="checkbox" name="vol" id="ivol">
+                <label for="ivol">Volêi</label>
+            </p>
+            <p>
+                <input type="checkbox" name="ten" id="iten" checked>
+                <label for="iten">Tênis</label>
+            </p>
+            <p>
+                <input type="checkbox" name="nat" id="inat">
+                <label for="inat">Natação</label>
+            </p>
         </fieldset>
         <p>
-            <input type="submit" value="Enviar">
-            <input type="reset" value="Limpar">
+            <input type="submit" value="Enviar"> 
+            <input type="reset" value="Apagar">
         </p>
     </form>
 </body>

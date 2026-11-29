@@ -3,43 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabelas Responsivas</title>
+    <title>Tabelas</title>
     <style>
         body {
-            font-family: Arial, Helvetica, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
+
         table {
             border-collapse: collapse;
+            width: 500px;
         }
+
         caption {
-            font-size: 1.2em;
-            font-weight: bolder;
-            padding: 20px;
+            font-size: 1.3em;
+            font-weight: bold;
         }
 
-        th, td {
-            border: 1px solid black;
-            padding: 10px;
+        thead {
+            top: 0;
+            position: sticky;
+            scale: 1;
+            background-color: gray;
+            border: 2px solid black;
         }
 
-        tr:nth-child(even) {
-            background-color: rgb(228, 228, 228);
+        tr,td, th {
+            border: 0.5px solid black;
+            padding: 8px;
         }
 
-        div#container {
+        tbody tr:nth-child(even) {
+            background-color: rgba(128, 128, 128, 0.336);
+        }
+
+        .p {
+            background-color: aqua;
+        }
+
+        .s {
+            background-color: brown;
+        }
+
+        .t {
+            background-color: chocolate;
+        }
+
+        .q {
+            background-color: darkslategray;
+        }
+
+        #container {
             overflow-x: auto;
         }
+
+        .produtos {
+            background-color: gray;
+            position: sticky;
+            scale: 1.001;
+            left: 0;
+        }
+
+        tbody tr:nth-child(odd) .produtos {
+            background-color: lightgray;
+        }
+         
     </style>
 </head>
 <body>
-    <h1>Tabelas em telas pequenas</h1>
-    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad, odit. Ex iusto optio ipsa saepe eum explicabo non dolor perspiciatis cum reprehenderit? Dolores nisi nulla dicta quo nostrum sit vel.</p>
     <div id="container">
         <table>
-            <caption>Tabelas responsivas</caption>
             <thead>
                 <tr>
-                    <th>Produto</th>
+                    <th class="produtos">Produto</th>
                     <th>Jan</th>
                     <th>Fev</th>
                     <th>Mar</th>
@@ -56,7 +91,7 @@
             </thead>
             <tbody>
                 <tr>
-                    <td>TV 40"</td>
+                    <td class="produtos">TV 40"</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -71,7 +106,7 @@
                     <td>16</td>
                 </tr>
                 <tr>
-                    <td>Home Theater</td>
+                    <td class="produtos">Home Theater</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -86,7 +121,7 @@
                     <td>16</td>
                 </tr>
                 <tr>
-                    <td>Samsung Galaxy S20</td>
+                    <td class="produtos">Samsung Galaxy S20</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -101,7 +136,7 @@
                     <td>16</td>
                 </tr>
                 <tr>
-                    <td>iPad Mini</td>
+                    <td class="produtos">iPad Mini</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -116,7 +151,7 @@
                     <td>16</td>
                 </tr>
                 <tr>
-                    <td>PlayStation 4</td>
+                    <td class="produtos">PlayStation 4</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -131,7 +166,7 @@
                     <td>16</td>
                 </tr>
                 <tr>
-                    <td>Lava louças</td>
+                    <td class="produtos">Lava Louças</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -146,7 +181,7 @@
                     <td>16</td>
                 </tr>
                 <tr>
-                    <td>Amazon Echo</td>
+                    <td class="produtos">Amazon Echo</td>
                     <td>01</td>
                     <td>04</td>
                     <td>07</td>
@@ -160,6 +195,7 @@
                     <td>04</td>
                     <td>16</td>
                 </tr>
+
             </tbody>
         </table>
     </div>

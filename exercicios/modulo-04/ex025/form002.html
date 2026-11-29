@@ -3,23 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>formularios</title>
 </head>
 <body>
-    <h1>Teste de Formulário</h1>
-    <form action="cadastro.php" method="POST" autocomplete="on">
+    <h1>formularios</h1>
+    <form action="cadastro.php" autocomplete="on" method="post">
         <p>
-            <label for="iusu">Usuário: </label>
-            <input type="text" name="usu" id="iusu" required minlength="5" maxlength="30" size="10" placeholder="nome do usuário" autocomplete="username">
+            <label for="iuso">Usuario:</label>
+            <input type="text" name="usu" id="iuso" autocomplete="username" required size="20" maxlength="20" minlength="3" placeholder="Digite o seu nome">
         </p>
         <p>
             <label for="isen">Senha: </label>
-            <input type="password" name="sen" id="isen" required minlength="8" maxlength="20" size="8" placeholder="mínimo 8 letras" autocomplete="current-password">
+            <input type="password" name="sen" id="isen" autocomplete="current-password" required size="15" maxlength="15" minlength="8" placeholder="Digite sua senha">
         </p>
-        <p>
-            <input type="submit" value="Enviar">
-            <input type="reset" value="Limpar">
-        </p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Apagar formulario">
     </form>
 </body>
 </html>
