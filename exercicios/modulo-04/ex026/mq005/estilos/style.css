@@ -97,3 +97,42 @@ article > p {
     margin-bottom: 20px;
     text-indent: 20px;
 }
+
+@media screen and (min-width: 768px) {
+    #burguer {
+        display: none;
+    }
+
+    menu {
+        transition: 0.30s;
+        position: relative;
+        width: 100%;
+        padding: 0px;
+        background-color: gray;
+        left: 0;
+        border-radius: 0px 0px 10px 0px;
+        box-shadow: none;
+        z-index: 1;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: row;
+    }
+
+    header {
+        box-shadow: none;
+        margin-bottom: -3px;
+    }
+
+    a {
+        margin-bottom: 0px;
+        padding: 10px;
+        border-radius: 5px 5px 0px 0px;
+        margin: 0px 5px;
+    }
+
+    main {
+        width: 768px;
+    }
+}

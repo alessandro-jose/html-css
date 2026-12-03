@@ -6,7 +6,7 @@
     <title>Media Query</title>
     <link rel="stylesheet" href="estilos/style.css">
 </head>
-<body>
+<body onresize="mudoutamanho()">
     <header>
         <h1>Meu site</h1>
 
@@ -46,6 +46,13 @@
             }
         })
 
+        function mudoutamanho() {
+            if (window.innerWidth >= 768) {
+                menu.style.left = '-1px'
+            } else {
+                menu.style.left = '-120px'
+            }
+        }
         
     </script>
 </body>
