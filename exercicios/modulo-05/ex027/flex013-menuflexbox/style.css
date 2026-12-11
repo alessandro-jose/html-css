@@ -1,23 +1,22 @@
 @charset "UTF-8";
 
 :root {
-    /* Fundos */
-    --cor-fundo: #0b1120;          /* Fundo principal azul-noite */
-    --cor-header: #111827;         /* Cabeçalho azul-chumbo */
-    --cor-main: #111827;           /* Caixa de texto principal */
-    --cor-borda: #1e293b;          /* Bordas discretas */
+    /* Fundos: azul-ardósia profundo (estilo Vizua) */
+    --cor-fundo: #0f172a;          /* Fundo principal da página */
+    --cor-header: #1e293b;         /* Barra superior */
+    --cor-main: #1e293b;           /* Caixa de conteúdo */
+    --cor-borda: #334155;          /* Bordas sutis que separam os blocos */
 
-    /* Textos */
-    --cor-titulo: #f8fafc;         /* Branco suave do título */
-    --cor-letra: #cbd5e1;          /* Cinza claro do parágrafo */
+    /* Textos: suaves para não cansar a vista */
+    --cor-titulo: #f8fafc;         /* Branco gelo para títulos */
+    --cor-letra: #cbd5e1;          /* Cinza claro para textos */
 
-    /* Botões e Destaques */
-    --cor-botao: #1e293b;          /* Fundo dos botões do menu */
-    --cor-botao-hover: #334155;    /* Cor ao passar o mouse */
-    --cor-botao-texto: #f1f5f9;    /* Letra branca/clara dos botões */
-    --cor-destaque: #38bdf8;       /* Azul ciano do risquinho animado */
+    /* Destaques e Botões: azul índigo/ciano característico da interface */
+    --cor-botao: #314057;          /* Azul vibrante do botão principal */
+    --cor-botao-hover: #222a3b;    /* Tom mais fechado ao passar o mouse */
+    --cor-botao-texto: #ffffff;    /* Texto branco nítido */
+    --cor-destaque: #38bdf8;       /* Azul ciano para detalhes e ícones */
 }
-
 
 * {
     color: var(--cor-letra);
@@ -68,7 +67,7 @@ h1,h2 {
 header {
     background-color: var(--cor-header);
     border-radius: 0px 0px 5px 5px;
-    box-shadow: 1px 0px 50px black;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.651);
     z-index: 1;
     text-align: center;
     color: var(--cor-header-texto);
@@ -83,7 +82,7 @@ nav {
     left: -150px;
     transition: .3s;
     border: 1px solid black;
-    box-shadow: inset 1px 1px 10px block;
+    box-shadow: inset 1px 1px 10px black;
     width: 150px;
     border-radius: 20px 3px 20px 20px;
 }
@@ -123,9 +122,9 @@ main {
     padding-top: 30px;
     padding-bottom: 20px;
     height: 100%;
-    width: 90%;
-    box-shadow: 1px 0px 10px black;
-    margin: auto;
+    width: 100%;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.548);
+    margin:10px auto;
     padding: 10px;
 }
 
@@ -136,9 +135,6 @@ footer {
   width: 100%;
   padding: 5px;
   background-color: rgb(1, 16, 54);
-  box-shadow: 0px 1px 50px black;
-  text-align: center;
-  margin: 0px;
   font-size: 0.8em;
 }
 
